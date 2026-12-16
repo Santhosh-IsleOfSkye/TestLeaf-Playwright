@@ -1,0 +1,36 @@
+
+  [
+    
+  {
+  "TCID": "TC001",
+  "Source": "Direct Mail",
+  "Marketing Campaign": "DEMO_MKTG_CAMP",
+  "Industry": 6,
+  "Preferred Currency": "INR",
+  "Country": "IND",
+  "State/Province": "IN-GJ"
+  },
+
+  {
+  "TCID": "TC002",
+  "Source": "Direct Mail",
+  "Marketing Campaign": "DEMO_MKTG_CAMP",
+  "Industry": 6,
+  "Preferred Currency": "INR",
+  "Country": "IND",
+  "State/Province": "IN-GJ"
+  },
+
+  {
+  "TCID": "TC003",
+  "Source": "Direct Mail",
+  "Marketing Campaign": "DEMO_MKTG_CAMP",
+  "Industry": 6,
+  "Preferred Currency": "INR",
+  "Country": "IND",
+  "State/Province": "IN-GJ"
+  }
+
+]
+
+  
